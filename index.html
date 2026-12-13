@@ -1,0 +1,1094 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#14151a">
+<title>Grand Theft Molar | The Vice Life</title>
+<meta name="description" content="Un día en la vida de Dani. Tres misiones. Tres facetas. Una reputación que mantener. ¿Qué podría salir mal?">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Grand Theft Molar: The Vice Life">
+<meta property="og:description" content="Un día en la vida de Dani. Tres misiones. Tres facetas. Una reputación que mantener. ¿Qué podría salir mal?">
+<meta property="og:image" content="assets/cover.webp">
+<meta property="og:image:alt" content="Dani en Bahía Coral al atardecer">
+<style>
+
+:root{color-scheme:dark;--ink:#13151a;--cream:#fff0d6;--teal:#a9f3dc;--orange:#ff956d;--pink:#ff8ead;--active:var(--pink);--line:rgba(255,230,218,.22);font:16px/1.45 'Segoe UI',system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;background:#14151a;color:#fff4e8}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #fff;outline-offset:4px}button:disabled{cursor:default}[hidden]{display:none!important}
+svg:not([width]){width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+.experience{position:relative;isolation:isolate;overflow:hidden;min-height:100svh;background:#1a222e}.experience[data-theme=dental]{--active:var(--teal)}.experience[data-theme=sport]{--active:var(--orange)}.experience[data-theme=party]{--active:var(--pink)}
+.world,.frame,.fallback,.shade,.grain,.flash,#atmosphere,#film{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.world{z-index:-1;overflow:hidden}.fallback{background:radial-gradient(ellipse at 63% 28%,#783e56,transparent 58%),linear-gradient(130deg,#171924,#344b66 52%,#6e3759)}[data-theme=dental] .fallback{background:radial-gradient(at 75% 30%,#548e89,transparent 60%),#182931}[data-theme=sport] .fallback{background:radial-gradient(at 75% 35%,#9a552b,transparent 60%),#221d28}.frame{background-repeat:no-repeat;background-size:cover;background-position:center;opacity:0;transform-origin:var(--pivot,60% 48%);transform:scale(1.035);will-change:transform,opacity;transition:opacity .42s ease}.frame.visible{opacity:1}#film{object-fit:cover}#atmosphere{opacity:.68}
+.shade{background:linear-gradient(0deg,#11121be8,transparent 38%),linear-gradient(180deg,#121520b5,transparent 28%)}[data-mode=home] .shade{background:linear-gradient(90deg,rgba(13,17,30,.97) 0%,rgba(16,19,30,.85) 26%,rgba(22,20,32,.48) 45%,transparent 73%),linear-gradient(0deg,#151622f5 0%,transparent 28%),linear-gradient(180deg,#111420a0,transparent 17%)}
+.grain{opacity:.14;background-image:repeating-linear-gradient(0deg,transparent 0 3px,#10121880 4px 5px,transparent 6px);mix-blend-mode:soft-light}
+.flash{opacity:0;background:#fff2d5}.flash.active{animation:flash .6s ease-out}@keyframes flash{0%{opacity:.44}100%{opacity:0}}
+.top{position:absolute;inset:max(18px,env(safe-area-inset-top)) max(4.5vw,env(safe-area-inset-right)) auto max(4.5vw,env(safe-area-inset-left));display:flex;align-items:flex-start;justify-content:space-between;gap:12px;z-index:11}.place,.controls{display:flex;align-items:center;gap:9px}.place{padding:10px 0;color:#fff5e3;font-weight:800;font-size:.73rem;letter-spacing:.18em;text-shadow:0 2px 6px #000}.dot{width:8px;height:8px;background:var(--active);box-shadow:0 0 13px var(--active);transform:rotate(45deg);flex:none}.controls{position:relative}
+.utility,.primary{min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:12px;border:1px solid var(--line);border-radius:3px;padding:0 15px;font-size:.8rem;font-weight:800;letter-spacing:.045em;transition:background .18s,transform .18s,color .18s}.utility{background:#181827bb;color:#fff3e6;backdrop-filter:blur(9px)}.utility:hover{background:#413946}.square{width:46px;padding:0}.primary{color:#191824;background:#ffb48e;border-color:#ffc4a5;box-shadow:0 8px 26px #0e101c6b;text-transform:uppercase;justify-content:space-between;gap:32px;padding:0 18px}.primary:hover{background:#ffcfb4;transform:translateY(-2px)}.primary:active,.utility:active{transform:translateY(1px)}.volume{display:flex;align-items:center;gap:10px;position:absolute;right:0;top:calc(100% + 8px);padding:9px 11px;background:#1b1721e8;border:1px solid var(--line);font-size:.77rem;border-radius:4px}.volume input{width:103px;accent-color:var(--active)}
+.home{display:flex;min-height:100svh;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;padding:clamp(74px,10vh,125px) 7vw clamp(110px,13vh,154px);width:max-content;max-width:100%}.eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 12px;color:var(--active);font-size:.71rem;font-weight:900;letter-spacing:.19em;text-transform:uppercase}.eyebrow span:not(.inline-rule){width:27px;height:1px;background:currentColor}
+h1,h2,.signature,.board strong{font-family:Impact,'Arial Black','Segoe UI Black',sans-serif;font-weight:900;text-transform:uppercase;line-height:.96;letter-spacing:-.02em}
+h1{font-size:clamp(4.25rem,min(8.5vw,14.7vh),10.25rem);color:var(--cream);margin:0;text-shadow:3px 4px 0 #272434;line-height:.89}h1 i{font-style:normal;color:#ffaf8a}.signature{font-family:'Segoe UI',sans-serif;color:#ff8eb6;font-style:italic;letter-spacing:.28em;margin:.4em 0 .58em;font-size:clamp(1.04rem,3vw,2.4rem);text-shadow:0 0 19px #e24289ad}.hook{font-weight:750;font-size:clamp(1rem,1.66vw,1.38rem);line-height:1.28;margin:0 0 7px}.strap{margin:0 0 21px;color:#ded0d2;font-size:.94rem;max-width:28rem}.home .primary{min-height:54px}.orientation{display:flex;align-items:center;gap:7px;margin:13px 0 0;color:#d9cbd1;font-size:.72rem}.orientation svg{width:15px;height:15px}
+.chapters{position:absolute;bottom:max(28px,calc(15px + env(safe-area-inset-bottom)));left:7vw;right:7vw;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.chapters span{border-top:1px solid #e6cad263;padding-top:12px;font-size:.83rem;color:#ffe9dd}.chapters i{font-size:.65rem;color:#ff9ab6;font-style:normal;font-weight:850;font-variant-numeric:tabular-nums;margin-right:8px;letter-spacing:.1em}
+[data-mode=play] main{min-height:100svh}.players{position:absolute;z-index:5;top:max(74px,calc(55px + env(safe-area-inset-top)));left:4.5vw;display:flex;align-items:center;gap:12px;text-shadow:0 2px 10px #000}.statline{display:flex;gap:5px}.stat{display:flex;gap:5px;align-items:center;border:1px solid #fff3;background:#151623a6;padding:4px 8px;border-radius:3px;min-width:42px;font-size:.75rem;font-variant-numeric:tabular-nums}.stat svg{height:15px;width:15px}.stat[data-stat=dental],.delta.dental{color:var(--teal)}.stat[data-stat=sport],.delta.sport{color:var(--orange)}.stat[data-stat=party],.delta.party{color:var(--pink)}.stars{color:#e1cbd9;letter-spacing:.1em;font-size:.85rem}.stars b{color:#ffb072}
+.phone,.outcome,.scene-names,.board{position:absolute;z-index:2;border:1px solid var(--line);background:#131522e0;backdrop-filter:blur(10px);border-left:3px solid var(--active);border-radius:3px;animation:enter .35s ease-out both}@keyframes enter{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+.phone{top:max(78px,calc(59px + env(safe-area-inset-top)));right:4.5vw;padding:12px 15px;max-width:min(330px,88vw);font-size:.92rem}.phone b,.outcome b{display:block;color:var(--active);font-size:.69rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:3px}
+.outcome{bottom:23%;left:5vw;padding:12px 16px;max-width:90vw}.outcome strong{display:block;font-size:clamp(1rem,2.6vw,1.8rem)}.outcome p{margin:4px 0 0;font-weight:750}.scene-names{bottom:22%;right:6vw;padding:10px 15px;min-width:130px;text-transform:uppercase;letter-spacing:.13em;font-weight:900;color:var(--active)}.scene-names span{display:block;text-transform:none;font-weight:650;letter-spacing:0;font-size:.75rem;color:#fff0dd}
+.subtitle{position:absolute;z-index:3;left:50%;bottom:max(7%,calc(20px + env(safe-area-inset-bottom)));transform:translateX(-50%);width:max-content;max-width:min(710px,89vw);text-align:center;background:#10121ddc;border-radius:4px;padding:.55em .9em;font-size:clamp(.97rem,2.25vw,1.35rem);font-weight:640;line-height:1.25;color:#fff7e8;text-shadow:0 2px 4px #000}.subtitle b{color:var(--active);margin-right:.32em}
+.cinema{position:absolute;z-index:2;inset:0;display:grid;align-content:center;justify-items:center;text-align:center;padding:5vw;background:linear-gradient(90deg,#12152180,#16132262,#12152180)}.cinema>*{animation:enter .5s ease-out both}.cinema .eyebrow,.results .eyebrow{color:var(--active)}.cinema h2,.results h2{color:var(--cream);font-size:clamp(2.65rem,7.8vw,8.4rem);max-width:16ch;margin:0;text-shadow:2px 4px 8px #1117279c}.cinema p{font-size:clamp(.94rem,2.1vw,1.34rem);margin:.65rem 0 0;max-width:46ch;text-shadow:0 2px 6px #000}.cinema.loading{background:#161528a1}.cinema.loading h2{font-family:'Segoe UI',sans-serif;text-transform:none;letter-spacing:-.04em;font-size:clamp(1.65rem,4.7vw,4rem);max-width:25ch;font-style:italic;line-height:1.12}
+.board{top:26%;left:7vw;padding:12px 20px;display:grid;gap:3px;line-height:1.25}.board strong{font-size:clamp(1.6rem,4vw,3rem);color:#ffc99e}.board span{font-size:clamp(.75rem,2vw,1.07rem);font-weight:750}.board small{font-size:.64rem;color:#dbc1b9}
+.decision,.pause-screen{position:absolute;inset:0;z-index:9;display:grid;align-items:end;background:linear-gradient(0deg,#151522 5%,#151522eb 42%,#13132248 100%);padding:5vw 6vw max(6vh,env(safe-area-inset-bottom))}.decision-inner{width:min(820px,100%);animation:enter .25s ease-out both}.decision h2{font-family:'Segoe UI',sans-serif;text-transform:none;line-height:1.04;font-size:clamp(1.55rem,4.8vw,3.8rem);letter-spacing:-.042em;margin:.1em 0 .55em}.options{display:grid;gap:8px}.choice{display:grid;grid-template-columns:32px 1fr 17px;align-items:center;gap:10px;text-align:left;color:#fff0df;min-height:52px;padding:8px 14px;border:1px solid #f4cfc048;border-radius:3px;background:#242338ec;font-size:clamp(.88rem,1.55vw,1.08rem);font-weight:650;line-height:1.18;transition:background .16s,border .16s,transform .16s}.choice:hover,.choice:focus-visible{background:#482f47;border-color:var(--active);transform:translateX(4px)}.choice:active{background:#724b59}.choice kbd{width:27px;height:27px;display:grid;place-items:center;border-radius:2px;border:1px solid #ffdbc64e;color:var(--active);font:800 .77rem/1 'Segoe UI',sans-serif}.choice svg{width:16px;height:16px;color:var(--active)}
+.pause-screen{place-content:center;justify-items:center;gap:8px;padding:20px;background:#10111dc2;z-index:10}.timeline{position:absolute;bottom:0;left:0;right:0;z-index:6;height:3px;background:#fbcfb335}.timeline div{width:100%;height:100%;transform:scaleX(0);transform-origin:left;background:var(--active)}
+[data-mode=results] .shade{background:linear-gradient(90deg,#151623fa 5%,#151624d2 40%,#20203920 88%),linear-gradient(0deg,#151623cf,transparent 45%)}.results{padding:clamp(80px,11vh,120px) 6vw max(25px,env(safe-area-inset-bottom));max-width:900px;min-height:100svh;display:flex;justify-content:center;align-items:flex-start;flex-direction:column;gap:0}.results h2{font-size:clamp(2.85rem,min(8vw,12vh),7rem);max-width:12ch}.inline-rule{width:18px;height:1px;background:currentColor}.ending-quote{font-size:clamp(1rem,1.7vw,1.25rem);font-weight:650;margin:.7rem 0 1.2rem}.final-stats,.final-details{display:grid;gap:8px;width:min(100%,650px)}.final-stats{grid-template-columns:repeat(3,minmax(0,1fr))}.final-stats .stat{min-height:57px;align-content:center;padding:8px 10px;display:grid;grid-template-columns:20px 1fr;gap:1px 5px}.final-stats strong{font-size:1.16rem}.final-stats span{grid-column:1/-1;color:#e5d5db;font-size:.69rem}.final-details{grid-template-columns:repeat(2,minmax(0,1fr));margin:12px 0 16px;font-size:.82rem}.final-details span{display:block;color:#dac8cf}.final-details b{font-size:.93rem;color:#fff0d8}.actions{display:flex;gap:9px;flex-wrap:wrap}.share-status{font-size:.76rem;min-height:1rem;margin:6px 0 0}.share-status:empty{visibility:hidden}.results textarea{margin-top:4px;width:min(100%,530px);resize:vertical;padding:6px;border:1px solid var(--line);background:#211e31;color:#fff}
+[data-mode=play] .experience,[data-mode=play]{height:100svh}
+@media (max-width:650px) and (orientation:portrait){
+  [data-mode=home] .shade{background:linear-gradient(0deg,#151624 0%,#151624e3 25%,#15162416 76%),linear-gradient(180deg,#151624bd,transparent 17%)}[data-mode=home] .frame{background-position:66% 33%!important}.home{padding:46vh 6vw 104px;min-height:100svh;justify-content:flex-end}.home .eyebrow{margin-bottom:8px;font-size:.62rem}.home h1{font-size:clamp(3.35rem,11vw,5.2rem)}.signature{font-size:1rem;margin:.5em 0 .72em}.hook{font-size:.98rem}.hook br{display:none}.strap{font-size:.78rem;margin-bottom:13px}.home .primary{min-height:47px}.orientation{margin-top:8px}.chapters{left:6vw;right:6vw;gap:9px;bottom:max(16px,env(safe-area-inset-bottom))}.chapters span{padding-top:7px;font-size:.67rem}.chapters i{display:block;margin:0}.top{left:5vw;right:5vw}.controls{gap:5px}.phone{top:114px}.scene-names{bottom:24%}.outcome{bottom:27%}.decision{padding:8vw 5vw max(5vh,env(safe-area-inset-bottom))}.decision h2{margin-bottom:.65em}.choice{min-height:57px;padding:8px 9px;grid-template-columns:26px 1fr 15px}.choice kbd{width:23px;height:24px}.choice:hover{transform:none}.results{padding:43vh 5vw 18px;justify-content:flex-end}.results h2{font-size:clamp(2.5rem,10vw,4.5rem)}[data-mode=results] .shade{background:linear-gradient(0deg,#151623 6%,#151623ed 35%,#15162328 79%)}.final-details{font-size:.74rem;gap:5px}.final-details b{font-size:.81rem}.actions button{min-height:44px;font-size:.73rem;padding:0 10px;gap:8px}
+}
+@media (max-height:520px) and (orientation:landscape){
+ .top{top:9px}.utility,.square{min-height:40px}.home{padding:49px 7vw 64px}.home h1{font-size:clamp(2.45rem,13vh,4.5rem)}.home .eyebrow{margin-bottom:7px}.signature{font-size:1rem;margin:.25em 0 .4em}.hook{font-size:.9rem}.hook br{display:none}.strap{margin-bottom:8px;font-size:.74rem}.home .primary{min-height:39px}.orientation{display:none}.chapters{bottom:max(11px,env(safe-area-inset-bottom))}.chapters span{padding-top:6px;font-size:.73rem}.players{top:52px}.phone{top:56px}.decision{padding:0 5vw max(13px,env(safe-area-inset-bottom))}.decision h2{font-size:1.68rem;margin-bottom:6px}.decision .eyebrow{margin-bottom:5px}.options{gap:5px}.choice{min-height:42px;padding:4px 10px}.results{padding-top:55px}.results h2{font-size:clamp(2rem,8vh,4rem)}.ending-quote{margin:.35rem 0 .55rem}.final-details{margin:7px 0}.final-stats .stat{min-height:39px}.actions button{min-height:37px}.board{top:23%}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.scene-names{display:flex;align-items:center;gap:10px;padding:8px 13px 8px 8px}.scene-names img{width:53px;height:53px;object-fit:cover;object-position:center 40%;border-radius:2px}.scene-names span{max-width:160px}
+
+.skyline{position:absolute;inset:0;width:100%;height:100%;opacity:.78}
+
+
+/* Diálogo, móvil y rótulos de la segunda edición. */
+.subtitle{top:57%;bottom:auto;transform:translate(-50%,-50%);display:grid;grid-template-columns:clamp(62px,8vw,112px) minmax(0,1fr);align-items:center;gap:clamp(12px,2.1vw,28px);width:min(870px,88vw);max-width:none;padding:clamp(11px,1.8vw,23px);border:1px solid #fff4;border-left:4px solid var(--active);border-radius:8px;background:linear-gradient(112deg,#151321f5,#251c30e9);box-shadow:0 12px 50px #09091283;backdrop-filter:blur(16px);text-align:left;text-shadow:none;z-index:7}
+.subtitle .speaker-photo,.subtitle .speaker-icon{width:100%;aspect-ratio:1;object-fit:cover;object-position:center;border-radius:6px;border:1px solid #fff6;display:grid;place-items:center;box-shadow:0 4px 21px #0006}
+.subtitle .speaker-icon{color:var(--active);background:linear-gradient(145deg,#392c4e,#221d2b)}.subtitle .speaker-icon svg{width:52%;height:52%}
+.subtitle b{display:block;color:var(--active);font-size:clamp(.65rem,1.05vw,.98rem);font-weight:900;letter-spacing:.18em;text-transform:uppercase;margin:0 0 .36em}
+.subtitle p{font-size:clamp(1.02rem,2.48vw,2.48rem);font-weight:800;line-height:1.13;letter-spacing:-.021em;margin:0;text-wrap:pretty}
+.phone[data-device]{top:38%;right:auto;left:5vw;width:min(410px,36vw);max-width:none;transform:none;padding:13px 15px 15px 57px;font-size:clamp(.89rem,1.8vw,1.35rem);font-weight:700;box-shadow:0 8px 36px #0008}
+.phone[data-device] svg{position:absolute;left:15px;top:15px;width:29px;height:29px;color:var(--active)}.phone[data-device] b{font-size:.67em;margin-bottom:.3em}
+.board,.heat{z-index:4;position:absolute;left:50%;top:51%;transform:translate(-50%,-50%);width:min(790px,82vw);padding:clamp(15px,3vw,34px);border:1px solid #ffc59885;border-inline-start:5px solid var(--active);box-shadow:0 15px 60px #130d1766;background:linear-gradient(132deg,#221b20f8,#402b28e8);backdrop-filter:blur(12px);border-radius:6px;text-align:center;animation:none}
+.board{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px 9px}.board strong,.board small{grid-column:1/-1}.board strong{font-size:clamp(2.5rem,10vw,8.2rem);line-height:.95;margin-bottom:.08em}.board span{padding:5px 3px;color:#ffe8cf;font-size:clamp(.83rem,2.2vw,1.65rem);letter-spacing:-.035em;font-weight:850}.board span:nth-child(2),.board span:nth-child(6){grid-column:1/-1;color:#ffcfab}
+.heat{display:grid;justify-items:center;gap:.22em;background:linear-gradient(120deg,#542718ed,#221d2ef2)}.heat strong{font-family:Impact,'Arial Black',sans-serif;font-size:clamp(4.5rem,16vw,14rem);color:#ffd4a3;line-height:.9;letter-spacing:.005em}.heat span,.heat small{font-weight:900;color:#ffd2aa;letter-spacing:.16em;font-size:clamp(.7rem,2vw,1.19rem)}
+@media(max-width:650px) and (orientation:portrait){
+  .subtitle{top:58%;grid-template-columns:53px minmax(0,1fr);width:91vw;gap:10px;padding:10px}.subtitle p{font-size:clamp(1.05rem,4.55vw,1.58rem)}.subtitle b{font-size:.69rem}
+  .phone[data-device]{top:66%;left:5vw;width:90vw;font-size:1.02rem}.board{width:91vw}.heat{width:88vw}
+}
+@media(max-height:520px) and (orientation:landscape){
+  .subtitle{top:56%;width:min(80vw,700px);grid-template-columns:47px minmax(0,1fr);padding:8px 11px}.subtitle p{font-size:clamp(1rem,3.8vh,1.48rem)}.subtitle b{font-size:.65rem}
+  .board{padding:8px 11px;max-width:62vw;gap:1px}.board strong{font-size:clamp(2.15rem,12vh,4rem)}.board span{padding:1px 3px;font-size:clamp(.79rem,3.7vh,1.06rem)}
+  .heat strong{font-size:clamp(3.35rem,29vh,9rem)}.phone[data-device]{font-size:.88rem}
+}
+
+@media(max-width:650px) and (orientation:portrait){[data-device=phone] #film,[data-device=watch] #film{object-position:72% center}}
+
+</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+  <symbol id="svg-play" viewBox="0 0 24 24"><path d="M7 4.5 20 12 7 19.5Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="svg-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="3"/></symbol>
+  <symbol id="svg-sound" viewBox="0 0 24 24"><path d="M10 5 5.5 9H3v6h2.5L10 19zM14 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></symbol>
+  <symbol id="svg-mute" viewBox="0 0 24 24"><path d="M10 5 5.5 9H3v6h2.5L10 19zM15 9l6 6m0-6-6 6"/></symbol>
+  <symbol id="svg-tooth" viewBox="0 0 24 24"><path d="M12 5c-3-3-8-2-8 3 0 3 1.5 6 2 9 .5 2 1 3 2 3 2 0 1.5-6 4-6s2 6 4 6c1 0 1.5-1 2-3 .5-3 2-6 2-9 0-5-5-6-8-3Zm0 0 2 1.5"/></symbol>
+  <symbol id="svg-sport" viewBox="0 0 24 24"><path d="m13 2-8 12h6l-1 8 9-12h-6z"/></symbol>
+  <symbol id="svg-party" viewBox="0 0 24 24"><path d="M4 4h16l-8 9Zm8 9v7m-5 0h10M7 8h10"/></symbol>
+  <symbol id="svg-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="svg-back" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></symbol>
+  <symbol id="svg-share" viewBox="0 0 24 24"><path d="m7 11 10-6M7 13l10 6"/><circle cx="5" cy="12" r="2"/><circle cx="19" cy="4" r="2"/><circle cx="19" cy="20" r="2"/></symbol>
+  <symbol id="svg-rotate" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="10" rx="2"/><path d="M18 4h3V1M3 20h3v3"/></symbol>
+<symbol id="svg-mobile" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10 5h4m-3 13h2"/></symbol><symbol id="svg-watch" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="4"/><path d="M9 6l1-4h4l1 4M9 18l1 4h4l1-4m-3-9v3l2 1"/></symbol><symbol id="svg-narrator" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M6 11a6 6 0 0 0 12 0m-6 6v4m-3 0h6"/></symbol></svg>
+<div class="experience" id="experience" data-mode="home" data-theme="intro">
+  <div class="world" aria-hidden="true">
+    <div class="fallback"><svg class="skyline" aria-hidden="true" width="1440" height="800" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMax slice"><circle cx="1020" cy="275" r="118" fill="#efad8a" opacity=".16"/><path fill="#141b2e" d="M0 529h92v-46h43v-60h85v39h45V357h59v188h46v-63h55v-80h85v92h37v-31h63v-62h52v-87h81v20h27v172h67v-54h37v-33h56v85h53v-42h55v-56h68v67h62v-54h50v42h49v-22h77v223H0Z"/><path fill="#0c1421" d="M0 658c311-90 537 9 774-48 233-56 447-91 666-47v237H0Z"/><path d="M1210 656q-3-155-30-263m-1 0q-45-49-91-12m91 12q-48-25-80 20m80-20q43-48 87-14m-87 14q40-5 72 35m-72-35q0-51 49-69M206 652q18-108-4-191m0 0q-34-37-69-24m69 24q-43-14-61 21m61-21q16-49 57-49m-57 49q37-28 68-4" fill="none" stroke="#131a27" stroke-width="9" stroke-linecap="round"/></svg></div><div class="frame" id="frameA"></div><div class="frame" id="frameB"></div>
+    <video id="film" playsinline muted preload="none" hidden></video>
+    <canvas id="atmosphere"></canvas><div class="shade"></div><div class="grain"></div><div id="flash" class="flash"></div>
+  </div>
+  <header class="top">
+    <div class="place"><span class="dot"></span><span id="place">BAHÍA CORAL</span></div>
+    <div class="controls">
+      <button id="pause" class="utility square" aria-label="Pausar" hidden><svg><use href="#svg-pause"/></svg></button>
+      <button id="sound" class="utility" aria-pressed="false" aria-label="Activar sonido"><svg><use href="#svg-mute"/></svg><span>Sonido</span></button>
+      <label id="volumeWrap" class="volume" hidden><span>Volumen</span><input id="volume" aria-label="Volumen" type="range" min="0" max="100" value="62"></label>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="home" aria-labelledby="mainTitle">
+      <p class="eyebrow"><span></span> UNA AVENTURA INTERACTIVA</p>
+      <h1 id="mainTitle">GRAND<br>THEFT <i>MOLAR</i></h1>
+      <p class="signature">THE VICE LIFE</p>
+      <p class="hook">Un día en la vida de Dani.<br>¿Qué podría salir mal?</p>
+      <p class="strap">Tres misiones. Tres facetas. Una reputación que mantener.</p>
+      <button id="start" class="primary">Iniciar partida <svg><use href="#svg-play"/></svg></button>
+      <p class="orientation"><svg><use href="#svg-rotate"/></svg> Se disfruta mejor en horizontal</p>
+    </section>
+    <nav id="chapters" class="chapters" aria-label="Misiones del día">
+      <span><i>08:30</i> Clínica dental</span><span><i>16:00</i> Marcoach Box</span><span><i>21:30</i> Paseo de los Neones</span>
+    </nav>
+    <section id="players" class="players" aria-label="Estadísticas" hidden>
+      <div id="stats" class="statline"></div>
+      <div id="starsHud" class="stars" aria-label="Caos 0 de 5"></div>
+    </section>
+    <div id="phone" class="phone" role="status" hidden></div>
+    <div id="cinema" class="cinema" hidden>
+      <span id="cardTag" class="eyebrow"></span><h2 id="cardTitle"></h2><p id="cardDetail"></p>
+    </div>
+    <div id="heat" class="heat" hidden><span>EXTERIOR · MARCOACH BOX</span><strong>30 °C</strong><small>16:00 · MAYO</small></div>
+    <div id="board" class="board" hidden><strong>MURPH</strong><span>1 milla corriendo</span><span>100 dominadas</span><span>200 flexiones</span><span>300 sentadillas</span><span>1 milla corriendo</span><small>Pizarra de la ficción</small></div>
+    <div id="sceneNames" class="scene-names" hidden></div>
+    <div id="subtitle" class="subtitle" role="status" hidden></div>
+    <div id="outcome" class="outcome" role="status" hidden></div>
+    <div id="pauseScreen" class="pause-screen" hidden>
+      <p class="eyebrow">PARTIDA EN PAUSA</p><button id="resume" class="primary">Continuar <svg><use href="#svg-play"/></svg></button>
+    </div>
+    <section id="decision" class="decision" aria-labelledby="question" hidden>
+      <div class="decision-inner">
+        <p id="decisionMeta" class="eyebrow"></p>
+        <h2 id="question" tabindex="-1"></h2>
+        <div id="options" class="options"></div>
+      </div>
+    </section>
+    <section id="results" class="results" aria-labelledby="endingTitle" hidden>
+      <p class="eyebrow">DANI <span class="inline-rule"></span> RESULTADO DE LA PARTIDA</p>
+      <h2 id="endingTitle" tabindex="-1"></h2><p id="endingQuote" class="ending-quote"></p>
+      <div id="finalStats" class="final-stats"></div>
+      <div id="finalDetails" class="final-details"></div>
+      <div class="actions">
+        <button id="replay" class="primary">Volver a jugar <svg><use href="#svg-back"/></svg></button>
+        <button id="share" class="utility">Compartir resultado <svg><use href="#svg-share"/></svg></button>
+      </div>
+      <p id="shareStatus" role="status" class="share-status"></p>
+      <textarea id="shareText" aria-label="Resultado para copiar" rows="3" readonly hidden></textarea>
+    </section>
+    <div class="timeline" id="timeline" hidden aria-hidden="true"><div id="timelineBar"></div></div>
+  </main>
+</div>
+<noscript>Activa JavaScript para jugar a Grand Theft Molar.</noscript>
+<script>
+
+const CAST = {
+  dani: { name:'Dani', role:'Dentista. Crossfitero. Cuñado profesional.', look:'Atlético, rostro afeitado y pelo corto oscuro', reference:'Retrato individual', wardrobe:['Bata blanca, uniforme, gafas y café','Camiseta técnica, pantalón corto, reloj y chaleco','Camiseta negra y ropa informal'], art:'cover' },
+  sheila: { name:'Sheila', role:'Higienista dental.', look:'Rizos rubio oscuro y sonrisa cómplice', reference:'Descripción original', wardrobe:['Uniforme turquesa y acreditación','', 'Ropa de fiesta'], art:'sheila' },
+  patri: { name:'Patri', look:'Rubia, muy musculada, brazos definidos', reference:'Retrato individual de Patri', wardrobe:['','Top deportivo azul','Ropa de fiesta'], art:'gym' },
+  carmen: { name:'Carmen', look:'Rubia, complexión deportiva', reference:'Retrato individual de Carmen', wardrobe:['','Ropa deportiva','Ropa de fiesta'], art:'rest' },
+  cris: { name:'Cris', look:'Atlética, pelo moreno rizado', reference:'Retrato individual de Cris', wardrobe:['','Ropa deportiva','Ropa de fiesta'], art:'gym' },
+  elena: { name:'Elena', look:'Atlética, pelo moreno liso', reference:'Retrato individual de Elena', wardrobe:['','Ropa deportiva','Ropa de fiesta'], art:'rest' },
+  marcos: { name:'Marcos', role:'El coach.', look:'Pelirrojo, atlético, sonrisa de coach satisfecho', reference:'Centro superior', wardrobe:['','Ropa deportiva','Ropa de fiesta'], art:'gym' },
+  sergio: { name:'Sergio', look:'Castaño, barba, atlético', reference:'Retrato individual de Sergio', wardrobe:['','Ropa deportiva','Ropa de fiesta'], art:'gym' },
+  gonxo: { name:'Gonxo', look:'Moreno, barba oscura, sonrisa fácil', reference:'Retrato individual de Gonxo', wardrobe:['','Ropa deportiva','Ropa de fiesta'], art:'rest' }
+};
+
+const CONFIG = {
+  publicUrl: '',
+  countdownSeconds: 0,
+  gain: 0.7,
+  recordedVoices: {
+    "Este es Dani. Dentista, crossfitero y especialista en eso de una y nos vamos. Hoy tú decides cómo le sale el día. ¡Vamos allá!": "assets/voz/01-narrador.wav",
+    "Dani, ya tienes al primer paciente esperando. Dice que no usa hilo dental porque mastica chicles sin azúcar.": "assets/voz/02-sheila.wav",
+    "Doctor, yo no uso hilo dental, pero mastico chicles sin azúcar.": "assets/voz/03-paciente.wav",
+    "Por fin alguien que se va a acordar del hilo.": "assets/voz/04-sheila.wav",
+    "Lo importante es que se lo has explicado en su idioma.": "assets/voz/05-sheila.wav",
+    "Voy a fingir que eso es un protocolo.": "assets/voz/06-sheila.wav",
+    "Dani, ha aparecido un paciente de última hora.": "assets/voz/07-sheila.wav",
+    "Pásalo. Todavía me queda un tres por ciento de paciencia.": "assets/voz/08-dani.wav",
+    "Sheila, queda todo organizado. Que alguien me guarde una comba.": "assets/voz/09-dani.wav",
+    "¡Hecho, te guardo una! Avísame cuando salgas de la clínica.": "assets/voz/10-gonxo.wav",
+    "Hoy hace buen día para hacerlo fuera.": "assets/voz/11-marcos.wav",
+    "Buena cara, Dani. No hace falta que sea la tuya.": "assets/voz/12-marcos.wav",
+    "Las agujetas no hacen guardias en la clínica. Yo sí.": "assets/voz/13-dani.wav",
+    "Levantamiento de tercio. La técnica, impecable.": "assets/voz/14-gonxo.wav",
+    "Como me siente, no me levanta nadie.": "assets/voz/15-dani.wav",
+    "Se ha ido corriendo. Espero que sepa volver.": "assets/voz/16-patri.wav",
+    "El descanso cuenta. Aunque el reloj no lo publique.": "assets/voz/17-marcos.wav",
+    "El reloj no se lo cree, pero yo te apoyo.": "assets/voz/18-elena.wav",
+    "Hoy tranquilos, ¿eh? Una y para casa.": "assets/voz/19-gonxo.wav",
+    "La primera entra sola, la segunda la acompaña.": "assets/voz/20-dani.wav",
+    "Mira, uno que se acuerda de la agenda.": "assets/voz/21-sheila.wav",
+    "Dani, llevas más minutos hablando de la carrera que corriendo.": "assets/voz/22-cris.wav",
+    "¿Qué le dice una muela a otra? Entre dientes te lo cuento.": "assets/voz/23-dani.wav",
+    "¿No íbamos a tomar una?": "assets/voz/24-elena.wav",
+    "Una por establecimiento.": "assets/voz/25-dani.wav",
+    "¿Una última?": "assets/voz/26-sergio.wav",
+    "Mañana me pasas el truco para irte a tiempo.": "assets/voz/27-sheila.wav",
+    "Me voy a dormir. Mi reloj manda más que yo.": "assets/voz/28-dani.wav",
+    "Alguien que le quite el cable. Después de este tema.": "assets/voz/29-gonxo.wav",
+    "Con todos ustedes, el dentista del año.": "assets/voz/30-sheila.wav",
+    "Podría haber bajado unos segundos.": "assets/voz/31-dani.wav",
+    "¡Que pase la leyenda!": "assets/voz/32-gonxo.wav"
+  },
+  art: Object.fromEntries(['cover','arrival','clinic','sheila','trophy','gym','workout','rest','finish','terrace','toast','dj','dawn','cast','city','daniPhone','phoneInsert','daniWatch','watchInsert','coat','clinicReaction','clinicText','dentalTools','gymTeam','gymDuet','gymWater','gymRun','nightFriends','nightGonxo','nightDance','nightExit'].map(name => [name,'assets/' + name + '.webp'])),
+  music: { intro:'', dental:'', sport:'', party:'' },
+  stats: [
+    { id:'dental', label:'Prestigio dental', short:'Dental', icon:'tooth' },
+    { id:'sport', label:'Rendimiento deportivo', short:'Deporte', icon:'sport' },
+    { id:'party', label:'Nivel de fiesta', short:'Fiesta', icon:'party' }
+  ]
+};
+
+const MISSIONS = [
+  { title:'PRÓLOGO', time:'07:00', place:'Bahía Coral', theme:'intro' },
+  { title:'LICENCIA PARA EMPASTAR', time:'08:30', place:'Clínica dental', objective:'Sobrevive a la jornada laboral.', theme:'dental' },
+  { title:'MURPH O MUERTE', time:'16:00', place:'Marcoach Box', objective:'Sobrevive al entrenamiento sin perder la dignidad.', theme:'sport' },
+  { title:'LA ÚLTIMA Y NOS VAMOS', time:'21:30', place:'Paseo de los Neones', objective:'Tómate una cerveza tranquilamente.', theme:'party' }
+];
+const box = ['dani','patri','carmen','cris','elena','marcos','sergio','gonxo'];
+const all = [...box,'sheila'];
+const shot = (at,art,camera='push',position='center 47%',video='') => ({at,art,camera,position,video});
+const line = (at,until,who,text) => ({at,until,who,text});
+const opt = (label,stat,points,art,title,dialogue,effect='flare') => ({label,stat,points,art,title,dialogue,effect});
+const scene = (mission,duration,shots,people,next,extras={}) => ({
+  mission,duration,shots,people,next,music:MISSIONS[mission].theme,description:shots.map(s=>s.art).join(' → '),video:'', effects:[],dialogue:[], ...extras
+});
+const card = (tag,title,detail='') => ({tag,title,detail});
+
+const STORY = {
+  sunrise: scene(0,20,[shot(0,'city','coast','center','assets/video/bahia.mp4'),shot(5,'coat','push'),shot(7,'dentalTools','slide'),shot(10,'gymRun','pull'),shot(13,'nightDance','slide'),shot(16,'cover','pull')],['dani','sheila','gonxo'],'introLoad',{
+    effects:[[.65,'alarm']], names:[[3,'dani']], dialogue:[line(1.1,10.4,'Voz en off','Este es Dani. Dentista, crossfitero y especialista en eso de una y nos vamos. Hoy tú decides cómo le sale el día. ¡Vamos allá!')],
+    cards:[[16,20,card('BAHÍA CORAL','GRAND THEFT MOLAR','THE VICE LIFE')]]
+  }),
+  introLoad: scene(0,3.75,[shot(0,'cover','pull')],['dani'],'arrival',{loading:'La primera entra sola, la segunda la acompaña.'}),
+  arrival: scene(1,5,[shot(0,'arrival','slow')],['dani'],'sheila',{ intro:true,effects:[[.1,'start']]}),
+  sheila: scene(1,8,[shot(0,'dentalTools','slide'),shot(1.6,'clinicReaction','push')],['dani','sheila'],'patient',{
+    names:[[.4,'sheila']],dialogue:[line(1.6,7.7,'sheila','Dani, ya tienes al primer paciente esperando. Dice que no usa hilo dental porque mastica chicles sin azúcar.')]
+  }),
+  patient: scene(1,7,[shot(0,'clinic','focus'),shot(5,'clinicReaction','push')],['dani','sheila','paciente'],'messages',{
+    dialogue:[line(.7,5.7,'Paciente','Doctor, yo no uso hilo dental, pero mastico chicles sin azúcar.')],
+    question:'¿Qué le dices al paciente?', consequence:9, options:[
+      opt('Explicarle la importancia de la higiene dental.','dental',25,'clinic','Lección de higiene','Sheila: Por fin alguien que se va a acordar del hilo.','spark'),
+      opt('Decirle que eso es como hacer CrossFit sin pesas.','sport',25,'sheila','Analogía deportiva','Sheila: Lo importante es que se lo has explicado en su idioma.','pulse'),
+      opt('Preguntarle si al menos utiliza enjuague después de las cervezas.','party',25,'arrival','Cuñadismo desbloqueado','Sheila: Voy a fingir que eso es un protocolo.','alert')
+    ]
+  }),
+  messages: scene(1,8,[shot(0,'clinicReaction','slide'),shot(3.2,'daniPhone','focus'),shot(4.2,'phoneInsert','slow','center','assets/video/movil.mp4')],['dani','sheila'],'lastPatient',{
+    dialogue:[line(.3,3.15,'sheila','Dani, ha aparecido un paciente de última hora.')],effects:[[3.5,'phone'],[5.2,'phone']],
+    device:'phone',messages:[[3.5,'MARCOACH BOX','Marcos · ¿Vienes al box o qué?'],[5.2,'GRUPO DE AMIGOS','Gonxo · ¿Una cerveza luego?']]
+  }),
+  lastPatient: scene(1,7,[shot(0,'daniPhone','slide'),shot(4,'clinicReaction','push')],['dani','sheila'],'closeDental',{
+    question:'Tres cosas a la vez. ¿Qué haces?', consequence:10, options:[
+      opt('Atender al último paciente.','dental',30,'clinic','Último empaste','Dani: Pásalo. Todavía me queda un tres por ciento de paciencia.','spark'),
+      opt('Dejar al paciente organizado con el equipo y salir hacia el box.','sport',30,'workout','Cambio de uniforme','Dani: Sheila, queda todo organizado. Que alguien me guarde una comba.','pulse'),
+      opt('Contestar al grupo: «Pedidme una».','party',30,'clinicText','Una reservada','Gonxo: ¡Hecho, te guardo una! Avísame cuando salgas de la clínica.','alert')
+    ]
+  }),
+  closeDental: scene(1,11,[shot(0,'arrival','slow')],['dani'],'loadDental',{
+    complete:'Bajas dentales 0 · Paciencia restante 3 %',effects:[[1,'win']]
+  }),
+  loadDental: scene(1,3.75,[shot(0,'cover','slide')],['dani'],'boxArrival',{loading:'Una cosa es perder una muela y otra perderse una ronda.'}),
+  boxArrival: scene(2,5,[shot(0,'gymTeam','slow')],box,'boxCast',{intro:true,effects:[[.1,'start']]}),
+  boxCast: scene(2,10,[shot(0,'gymTeam','slide'),shot(3.4,'gymDuet','coast'),shot(6.7,'gymWater','pull')],box,'board',{
+    names:[[.15,'patri'],[1.55,'carmen'],[2.95,'cris'],[4.35,'elena'],[5.75,'sergio'],[7.15,'gonxo'],[8.55,'marcos']]
+  }),
+  board: scene(2,9,[shot(0,'gym','focus'),shot(4.1,'gymRun','push')],box,'rest',{
+    board:true,heat:true,dialogue:[line(4.1,6.45,'marcos','Hoy hace buen día para hacerlo fuera.')],effects:[[6.5,'phone']],
+    question:'¿Cómo vas a afrontar el MURPH?',consequence:10,options:[
+      opt('Intentar el MURPH completo con chaleco, si las condiciones y la preparación lo permiten.','sport',30,'gymRun','Operación chaleco','Marcos: Buena cara, Dani. No hace falta que sea la tuya.','training'),
+      opt('Hacer una versión adaptada. Mañana hay pacientes.','dental',25,'gymDuet','Ritmo sostenible','Dani: Las agujetas no hacen guardias en la clínica. Yo sí.','training'),
+      opt('Cambiar el entrenamiento por un levantamiento de tercio.','party',30,'rest','Levantamiento olímpico','Gonxo: Levantamiento de tercio. La técnica, impecable.','medal')
+    ]
+  }),
+  rest: scene(2,8,[shot(0,'gymWater','pull'),shot(5,'gymTeam','focus')],box,'watch',{dialogue:[line(2,5,'dani','Como me siente, no me levanta nadie.')]}),
+  watch: scene(2,6,[shot(0,'daniWatch','push'),shot(1.3,'watchInsert','slow','center','assets/video/reloj.mp4')],box,'closeBox',{
+    device:'watch',messages:[[1,'RELOJ DEPORTIVO','Dani, ¿quieres registrar otra actividad?']],effects:[[1,'phone']],
+    question:'¿Registramos otra actividad?',consequence:9,options:[
+      opt('Salir a correr otros 5 kilómetros.','sport',30,'finish','Cinco kilómetros de propina','Patri: Se ha ido corriendo. Espero que sepa volver.','training'),
+      opt('Irse a casa a descansar. Mañana hay pacientes.','dental',25,'rest','Recuperación oficial','Marcos: El descanso cuenta. Aunque el reloj no lo publique.','spark'),
+      opt('Registrar las cervezas como recuperación activa.','party',30,'toast','Recuperación activa','Elena: El reloj no se lo cree, pero yo te apoyo.','alert')
+    ]
+  }),
+  closeBox: scene(2,8,[shot(0,'finish','slow')],box,'loadBox',{complete:'1.250 calorías ficticias · Ganas de contarlo 100 %',achievement:'Crossfitero insufrible',effects:[[.5,'win'],[4,'achievement']]}),
+  loadBox: scene(2,3.75,[shot(0,'cast','pull')],box,'nightArrival',{loading:'Nunca discutas con alguien que acaba de hacer un MURPH en mayo a 30 ºC a las 16:00 h.'}),
+  nightArrival: scene(3,5,[shot(0,'terrace','coast')],all,'oneBeer',{intro:true,effects:[[.1,'start']]}),
+  oneBeer: scene(3,9,[shot(0,'nightFriends','slide'),shot(1,'nightGonxo','focus','57% 47%'),shot(4.6,'nightFriends','pull')],all,'firstRound',{
+    dialogue:[line(1,4.4,'gonxo','Hoy tranquilos, ¿eh? Una y para casa.')],messages:[[5,'MENTIRA DETECTADA','El historial del grupo contradice esta afirmación.']],effects:[[5,'phone']]
+  }),
+  firstRound: scene(3,7,[shot(0,'toast','push')],all,'party',{
+    dialogue:[line(.7,4.8,'dani','La primera entra sola, la segunda la acompaña.')],
+    question:'El camarero está esperando. ¿Qué pides?',consequence:9,options:[
+      opt('Pedir una cerveza sin alcohol. Mañana toca madrugar.','dental',25,'toast','Mañana hay consulta','Sheila: Mira, uno que se acuerda de la agenda.','spark'),
+      opt('Pedir algo sin alcohol y hablar de tu ritmo medio en Strava.','sport',25,'terrace','Análisis del ritmo medio','Cris: Dani, llevas más minutos hablando de la carrera que corriendo.','pulse'),
+      opt('Pedir una ronda para todos y contar un chiste de cuñado.','party',30,'toast','Ronda y remate','Dani: ¿Qué le dice una muela a otra? Entre dientes te lo cuento.','medal')
+    ]
+  }),
+  party: scene(3,10,[shot(0,'nightFriends','slide'),shot(3,'nightDance','pull'),shot(5,'dj','pulse','center','assets/video/club.mp4'),shot(9,'nightGonxo','push')],all,'lastRound',{
+    dialogue:[line(.7,3,'elena','¿No íbamos a tomar una?'),line(4,6.6,'dani','Una por establecimiento.')]
+  }),
+  lastRound: scene(3,5,[shot(0,'nightDance','focus'),shot(2.5,'nightGonxo','slow')],all,'closeParty',{
+    musicSilence:true, messages:[[.15,'01:47','Una última decisión.']],dialogue:[line(.6,3,'sergio','¿Una última?')],
+    question:'¿Cómo acaba la noche?',consequence:10,options:[
+      opt('Irse a casa. Un profesional sabe cuándo retirarse.','dental',50,'dawn','Retirada profesional','Sheila: Mañana me pasas el truco para irte a tiempo.','spark'),
+      opt('Irse a dormir. Mañana hay tirada larga.','sport',50,'finish','Objetivo: tirada larga','Dani: Me voy a dormir. Mi reloj manda más que yo.','pulse'),
+      opt('Continuar la fiesta y convertirte en el DJ no solicitado.','party',50,'dj','DJ no solicitado','Gonxo: Alguien que le quite el cable. Después de este tema.','neon')
+    ]
+  }),
+  closeParty: scene(3,10,[shot(0,'nightDance','pull'),shot(5,'nightExit','slow')],all,'loadParty',{
+    complete:'La cerveza tranquila ha terminado. La tranquilidad queda en revisión.',effects:[[.5,'win']]
+  }),
+  loadParty: scene(3,3.75,[shot(0,'dawn','pull')],['dani'],'$ending',{loading:'«El alcohol mata lentamente, pero no tenemos prisa».',quoteBy:'Broma del grupo'})
+};
+
+const ENDINGS = {
+  dental: { title:'EL DENTISTA DEL AÑO', quote:'Ha salvado más dientes que noches de fiesta.', skill:'Empaste de élite', rank:'Dentista de los Santos', art:'trophy',
+    scene:scene(1,25,[shot(0,'trophy','slow'),shot(7,'trophy','focus'),shot(14,'trophy','pull')],['dani','sheila'],'$results',{
+      effects:[[.2,'win'],[3.5,'camera'],[6.1,'camera'],[9,'achievement']],dialogue:[line(3,7,'sheila','Con todos ustedes, el dentista del año.')],final:true
+    }) },
+  sport: { title:'EL ATLETA DEFINITIVO', quote:'Sus piernas piden descanso. Su Strava pide contenido.', skill:'MURPH a 30 grados', rank:'Bestia del box', art:'finish',
+    scene:scene(2,25,[shot(0,'finish','slow'),shot(8,'rest','slide'),shot(14,'finish','pull')],box,'$results',{
+      effects:[[.2,'win'],[6,'phone'],[9,'achievement']],messages:[[6,'RELOJ DEPORTIVO','Nuevo récord personal.']],dialogue:[line(8,12,'dani','Podría haber bajado unos segundos.')],final:true
+    }) },
+  party: { title:'LA LEYENDA DE LA NOCHE', quote:'Salió a tomar una. El resto es historia.', skill:'La última y nos vamos', rank:'Cuñado de élite', art:'dj',
+    scene:scene(3,25,[shot(0,'dj','pulse'),shot(6,'toast','pull'),shot(11,'nightExit','slow'),shot(20,'daniWatch','focus')],all,'$results',{
+      effects:[[.2,'win'],[14,'phone']],messages:[[14,'RELOJ DEPORTIVO','Dani, es hora de iniciar tu entrenamiento.']],dialogue:[line(3,7,'Gonxo','¡Que pase la leyenda!')],final:true
+    }) }
+};
+
+function freshState() {
+  return {scores:{dental:0,sport:0,party:0}, history:[], missions:0};
+}
+function applyChoice(state, nodeId, index) {
+  const option = STORY[nodeId]?.options?.[index];
+  if (!option || state.history.some(choice => choice.nodeId === nodeId)) throw new Error('Elección inválida: ' + nodeId);
+  state.scores[option.stat] += option.points;
+  state.history.push({nodeId,index,stat:option.stat});
+  return option;
+}
+function winner(state) {
+  const max = Math.max(...Object.values(state.scores));
+  return [...state.history].reverse().find(choice => state.scores[choice.stat] === max)?.stat || 'dental';
+}
+function chaos(state) {
+  return Math.min(5,Math.ceil((state.scores.party + state.history.length * 3) / 30));
+}
+function consequence(node, option, index) {
+  const separator = option.dialogue.indexOf(': ');
+  const speaker = option.dialogue.slice(0,separator);
+  const words = option.dialogue.slice(separator+2);
+  const sameMission = node.shots.at(-1).art;
+  return scene(node.mission,node.consequence,[
+    shot(0,option.art,['slide','focus','pulse'][index]),
+    shot(node.consequence * .62,index === 0 && sameMission !== option.art ? sameMission : option.art,'pull')
+  ],node.people,node.next,{
+    effects:[[0,'decision'],[.46,'points']], outcome:option,
+    dialogue:[line(1.8,node.consequence - .5,speaker,words)]
+  });
+}
+
+
+function createSound() {
+  let audio, master, music, effects, next=0, step=0;
+  let active=false, duck=1, muted=false, gain=CONFIG.gain;
+  let preset='', noise, song, voicePlayer, talking='', voicePrimed=false;
+  const patterns = {
+    intro:{tempo:126,chords:[[36,43,48,51,55],[39,46,51,55,58],[32,39,44,48,51],[34,41,46,50,53]],bass:.16,drive:.13,sync:[0,6,9,14]},
+    dental:{tempo:129,chords:[[36,43,48,52,55],[43,50,55,58,62],[33,40,45,48,52],[41,48,53,57,60]],bass:.19,drive:.16,sync:[0,3,7,10,14]},
+    sport:{tempo:138,chords:[[37,44,49,52,56],[37,44,49,52,56],[33,40,45,49,52],[35,42,47,51,54]],bass:.23,drive:.23,sync:[0,3,6,8,11,14]},
+    party:{tempo:144,chords:[[36,43,48,51,55],[36,43,48,51,55],[32,39,44,48,51],[34,41,46,50,53]],bass:.25,drive:.28,sync:[0,3,6,9,10,14]}
+  };
+  const songs = new Map();
+  const fallbackMen=['Pablo','Álvaro','Alvaro','Jorge','Diego','Enrique','Hombre','Male','Google español'];
+  const fallbackWomen=['Helena','Laura','Elvira','Isabel','Monica','Mónica','Lucía','Lucia','Mujer','Female','Paulina'];
+  const women = new Set(['Sheila','Cris','Elena','Patri','Carmen']);
+  function voiceFor(isFemale) {
+    const names=isFemale?fallbackWomen:fallbackMen;
+    return (window.speechSynthesis?.getVoices() || []).find(v=>v.localService && v.lang.toLowerCase().startsWith('es') && names.some(name=>v.name.toLowerCase().includes(name.toLowerCase())));
+  }
+  function refresh() {
+    if (master) {
+      master.gain.setTargetAtTime(muted?0:gain,audio.currentTime,.045);
+      music.gain.setTargetAtTime(active&&!song?duck*.71:0,audio.currentTime,.12);
+    }
+    if(song) song.volume=muted?0:Math.min(1,gain*duck*.76);
+    if(voicePlayer) voicePlayer.volume=Math.min(1,gain*1.35);
+  }
+  function player() {
+    if(!voicePlayer) { voicePlayer=new Audio(); voicePlayer.preload='auto'; }
+    return voicePlayer;
+  }
+  function connect() {
+    const AudioEngine=window.AudioContext||window.webkitAudioContext;
+    if(!audio&&AudioEngine) {
+      audio=new AudioEngine();
+      master=audio.createGain();music=audio.createGain();effects=audio.createGain();
+      const compressor=audio.createDynamicsCompressor();
+      compressor.threshold.value=-16;compressor.knee.value=14;compressor.ratio.value=4;
+      compressor.attack.value=.004;compressor.release.value=.15;
+      master.gain.value=0;music.gain.value=0;
+      music.connect(master);effects.connect(master);master.connect(compressor).connect(audio.destination);
+      noise=audio.createBuffer(1,audio.sampleRate,audio.sampleRate);
+      const samples=noise.getChannelData(0);
+      for(let i=0;i<samples.length;i++) samples[i]=Math.random()*2-1;
+      next=audio.currentTime+.06;
+      setInterval(schedule,35);
+    }
+    if(!voicePrimed&&Object.keys(CONFIG.recordedVoices).length) {
+      voicePrimed=true;
+      const media=player();
+      media.src='assets/voz/silencio.wav';
+      media.play().catch(()=>{});
+    }
+    audio?.resume().catch(()=>{});
+    refresh();
+  }
+  function tone(bus,time,freq,length,loud,type='sine',end=freq,lowpass=0) {
+    const osc=audio.createOscillator(), env=audio.createGain();
+    osc.type=type;
+    osc.frequency.setValueAtTime(freq,time);
+    osc.frequency.exponentialRampToValueAtTime(Math.max(19,end),time+length);
+    env.gain.setValueAtTime(.0001,time);
+    env.gain.exponentialRampToValueAtTime(loud,time+.008);
+    env.gain.exponentialRampToValueAtTime(.0001,time+length);
+    if(lowpass) {
+      const filter=audio.createBiquadFilter();
+      filter.type='lowpass';filter.frequency.value=lowpass;filter.Q.value=.7;
+      osc.connect(filter).connect(env);
+    } else osc.connect(env);
+    env.connect(bus);
+    osc.start(time);osc.stop(time+length+.016);
+  }
+  function hiss(bus,time,length,loud,freq) {
+    const src=audio.createBufferSource(), env=audio.createGain(), filter=audio.createBiquadFilter();
+    src.buffer=noise;filter.type='highpass';filter.frequency.value=freq;
+    env.gain.setValueAtTime(loud,time);
+    env.gain.exponentialRampToValueAtTime(.0001,time+length);
+    src.connect(filter).connect(env).connect(bus);
+    src.start(time,Math.random()*.4);src.stop(time+length+.01);
+  }
+  const note=midi=>440 * 2 ** ((midi-69)/12);
+  function beat(at,pattern) {
+    const {chords,bass,drive,sync}=pattern;
+    const s=step%16, bar=Math.floor(step/16);
+    const chord=chords[bar%chords.length];
+    const build=bar%8===7;
+    if(s%4===0) {
+      tone(music,at,157,.25,.36,'sine',44);
+      tone(music,at+.013,53,.17,drive,'triangle',43,135);
+      hiss(music,at,.029,.035,2000);
+    }
+    if(s%4===2||build) {
+      hiss(music,at,s%4===2?.095:.032,build?.071:.057,7300);
+      tone(music,at+.029,note(chord[0]),.156,bass,'sine',note(chord[0]));
+    }
+    if([4,12].includes(s)||build&&s>11) {
+      hiss(music,at,.11,.14,2200);
+      hiss(music,at+.018,.065,.09,3500);
+    }
+    if(sync.includes(s)) {
+      const index=(s+(bar%2))%4+1;
+      const pitch=note(chord[index]-(preset==='party'&&s%2?12:0));
+      tone(music,at+.015,pitch,.15,.035+drive*.33,'sawtooth',pitch*.996,preset==='dental'?1360:950+s*53);
+      if(s===0||s===8) tone(music,at+.033,note(chord[3]),.26,.035,'triangle');
+    }
+    if(s===14&&bar%4===3) tone(music,at,170,.26,.072,'sawtooth',520,1450);
+  }
+  function schedule() {
+    if(!audio||audio.state!=='running') return;
+    if(next<audio.currentTime-.35) next=audio.currentTime+.024;
+    const pattern=patterns[preset]||patterns.intro;
+    while(next<audio.currentTime+.105) {
+      if(active&&!song&&!muted&&duck>0) beat(next,pattern);
+      next+=60/pattern.tempo/4;
+      step++;
+    }
+  }
+  function stopVoice() {
+    talking='';
+    if(voicePlayer&&!voicePlayer.paused) voicePlayer.pause();
+    window.speechSynthesis?.cancel();
+  }
+  function speakLocal(text,who) {
+    if(muted||!window.SpeechSynthesisUtterance) return;
+    const voice=voiceFor(women.has(who));
+    if(!voice) return;
+    const speech=new SpeechSynthesisUtterance(text);
+    speech.voice=voice;speech.lang=voice.lang;speech.volume=Math.min(1,gain*1.4);
+    speech.rate=who==='Voz en off'?1.26:1.13;
+    speech.pitch=who==='Voz en off'?1.07:1;
+    window.speechSynthesis.speak(speech);
+  }
+  function say(text,who) {
+    stopVoice();
+    if(muted) return;
+    talking=text;
+    const source=CONFIG.recordedVoices[text];
+    if(!source) { speakLocal(text,who); return; }
+    const media=player();
+    media.src=source;
+    media.volume=Math.min(1,gain*1.35);
+    media.play().catch(()=>{if(talking===text) speakLocal(text,who);});
+  }
+  function fx(key) {
+    if(!audio||muted) return;
+    const now=audio.currentTime+.015;
+    const notes={alarm:[78,78,78],phone:[76,83],start:[47,54,59],win:[60,64,67,72],achievement:[67,71,74,79],decision:[53,60],points:[72,79],camera:[89],cut:[36]}[key]||[60];
+    notes.forEach((midi,i)=>tone(effects,now+i*(key==='alarm'?.16:.075),note(midi),key==='alarm'?.11:.19,key==='cut'?.045:.14,'triangle'));
+    if(key==='camera') hiss(effects,now,.095,.15,2350);
+    if(key==='start'||key==='decision') tone(effects,now,102,.34,.19,'sine',33);
+  }
+  function playSong() {
+    if(song&&song.paused) song.play().catch(()=>{song=null;refresh();});
+  }
+  function setTheme(theme) {
+    if(preset===theme) return;
+    song?.pause();
+    song=null;preset=theme;step=0;
+    const source=CONFIG.music[theme];
+    if(source) {
+      if(!songs.has(theme)) {
+        const media=new Audio(source);
+        media.loop=true;
+        media.addEventListener('error',()=>{if(song===media){song=null;refresh();}});
+        songs.set(theme,media);
+      }
+      song=songs.get(theme);
+      if(active&&!muted) playSong();
+    }
+    refresh();
+  }
+  return {
+    connect,fx,say,stopVoice,setTheme,
+    mood(isActive,level=1) {
+      if(active===isActive&&duck===level) return;
+      active=isActive;duck=level;
+      if(active&&!muted&&duck>0) playSong();
+      else song?.pause();
+      refresh();
+    },
+    setMute(value) {
+      muted=value;
+      if(muted) {stopVoice();song?.pause();}
+      else if(active&&duck>0) playSong();
+      refresh();
+    },
+    setGain(value) {gain=value;refresh();}
+  };
+}
+
+
+const $ = id => document.getElementById(id);
+const icon = name => '<svg aria-hidden="true"><use href="#svg-'+name+'"></use></svg>';
+const sound = createSound();
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const film = $('film');
+const canvas = $('atmosphere');
+const ink = canvas.getContext('2d');
+const planes = [$('frameA'),$('frameB')];
+const art = new Map(), movies = new Set();
+const durationOfShow = 255;
+const stats = new Map();
+const keys = ['A','B','C'];
+const cameras = {
+  push:['scale(1.02) translate(0,0)','scale(1.19) translate(-1.5%,.5%)'],
+  pull:['scale(1.23) translate(-2%,0)','scale(1.035) translate(0,0)'],
+  slide:['scale(1.14) translate(3%,0)','scale(1.16) translate(-3%,0)'],
+  coast:['scale(1.16) translate(-3%,1%)','scale(1.18) translate(3%,-1%)'],
+  focus:['scale(1.12) translate(0,0)','scale(1.39) translate(-1%,1%)'],
+  slow:['scale(1.04) translate(0,0)','scale(1.14) translate(-1%,1%)'],
+  pulse:['scale(1.04) translate(0,0)','scale(1.28) translate(1%,0)']
+};
+
+let id = '', current, state, finalId, resultText = '', activeShot = -1, activePlane = 0, planeRequest = 0;
+let elapsed = 0, runTime = 0, last = 0, waiting = false, paused = false, choiceTime = 0, muted = false, filmReady = false;
+let animation, scoreSound = '', displayLine, pendingVideo = '', videoAt = 0, lastArt = '', change = '';
+const portraitKey = name => name.toLowerCase();
+let completed = new Set();
+const loadCollection = () => {
+  try {
+    const saved = JSON.parse(localStorage.getItem('grand-theft-molar:finales:v1') || '[]');
+    return new Set(Array.isArray(saved) ? saved.filter(key=>Object.hasOwn(ENDINGS,key)) : []);
+  } catch { return new Set(); }
+};
+completed = loadCollection();
+
+function setVisible(element, value) { if (element.hidden===value) element.hidden = !value; }
+function focus(element) { element.focus({preventScroll:true}); }
+function hideNotes() { ['phone','cinema','board','heat','sceneNames','subtitle','outcome'].forEach(name => setVisible($(name),false)); }
+
+function selectMode(mode) {
+  $('experience').dataset.mode = mode;
+  setVisible($('home'),mode==='home');
+  setVisible($('chapters'),mode==='home');
+  setVisible($('players'),mode==='play');
+  setVisible($('pause'),mode==='play');
+  setVisible($('results'),mode==='results');
+  setVisible($('timeline'),mode==='play');
+}
+
+function imageFor(name) {
+  const src = CONFIG.art[name];
+  if (!src) return Promise.resolve(null);
+  if (!art.has(name)) art.set(name,new Promise(resolve=>{
+    const image = new Image();
+    image.onload = () => resolve(src);
+    image.onerror = () => resolve(null);
+    image.src = src;
+  }));
+  return art.get(name);
+}
+function showShot(shot,length) {
+  const token = ++planeRequest;
+  const cam = cameras[shot.camera] || cameras.push;
+  imageFor(shot.art).then(async source=>{
+    const path = source || await imageFor('cover');
+    if (!path || token!==planeRequest) return;
+    animation?.cancel();
+    const previous = planes[activePlane];
+    activePlane = 1-activePlane;
+    const plane = planes[activePlane];
+    plane.style.backgroundImage = 'url("'+path+'")';
+    plane.style.backgroundPosition = shot.position;
+    plane.classList.add('visible');
+    previous.classList.remove('visible');
+    if (!reduced && plane.animate) {
+      animation = plane.animate([{transform:cam[0]},{transform:cam[1]}],{duration:Math.max(1,length*1000),easing:'ease-in-out',fill:'both'});
+      if ($('experience').dataset.mode!=='home' && $('experience').dataset.mode!=='results') animation.pause();
+    }
+    lastArt = shot.art;
+  });
+}
+function stopFilm() {
+  pendingVideo = '';
+  filmReady = false;
+  film.pause();
+  film.removeAttribute('src');
+  film.load();
+  setVisible(film,false);
+}
+function preload(node) {
+  node?.shots.forEach(s => imageFor(s.art));
+  node?.options?.forEach(o => imageFor(o.art));
+  for (const source of [node?.video,...(node?.shots || []).map(s=>s.video)]) {
+    if (!source || movies.has(source)) continue;
+    movies.add(source);
+    const media=document.createElement('video');
+    media.preload='metadata';
+    media.src=source;
+  }
+}
+function flash() {
+  if (reduced) return;
+  const light=$('flash');
+  light.classList.remove('active');
+  void light.offsetWidth;
+  light.classList.add('active');
+}
+function cardOn(value, isLoading=false) {
+  const container=$('cinema');
+  container.classList.toggle('loading',isLoading);
+  $('cardTag').textContent=value.tag;
+  $('cardTitle').textContent=value.title;
+  $('cardDetail').textContent=value.detail;
+  setVisible(container,true);
+}
+function updateScores() {
+  for (const [key,label] of stats) label.textContent=state.scores[key];
+  const level=chaos(state);
+  $('starsHud').setAttribute('aria-label','Caos '+level+' de 5');
+  $('starsHud').innerHTML='<b aria-hidden="true">'+'★'.repeat(level)+'</b><span aria-hidden="true">'+'☆'.repeat(5-level)+'</span>';
+}
+function runStart() {
+  sound.connect();
+  state = freshState();
+  finalId = '';
+  runTime = 0;
+  paused = false;
+  waiting = false;
+  displayLine = null;
+  $('timelineBar').style.transform='scaleX(0)';
+  $('shareStatus').textContent='';
+  setVisible($('shareText'),false);
+  setVisible($('pauseScreen'),false);
+  setVisible($('decision'),false);
+  setVisible($('volumeWrap'),false);
+  selectMode('play');
+  updateScores();
+  begin('sunrise',STORY.sunrise);
+  focus($('pause'));
+}
+function begin(key, node) {
+  id=key;
+  current=node;
+  elapsed=0;
+  activeShot=-1;
+  change='';
+  displayLine=null;
+  scoreSound='';
+  hideNotes();
+  sound.stopVoice();
+  const chapter=MISSIONS[node.mission];
+  $('experience').dataset.theme=chapter.theme;
+  $('place').textContent=chapter.time+'  /  '+chapter.place.toUpperCase();
+  sound.setTheme(node.music);
+  sound.mood(!paused,node.musicSilence ? 0 : 1);
+  $('experience').dataset.effect=node.outcome?.effect || (node.loading?'loading':'');
+  if (node.device) $('experience').dataset.device=node.device; else delete $('experience').dataset.device;
+  if (pendingVideo) stopFilm();
+
+  if (node.complete) state.missions++;
+  preload(node);
+  preload(STORY[node.next]);
+  if (node.next==='$ending') Object.values(ENDINGS).forEach(item=>preload(item.scene));
+  render(-.01);
+}
+function showVideo(source,at) {
+  if (pendingVideo===source) return;
+  if (pendingVideo) stopFilm();
+  if (!source) return;
+  pendingVideo=source; videoAt=at;
+  film.src=source;
+  if (!paused && !waiting) film.play().catch(()=>{});
+}
+film.addEventListener('playing',()=>{
+  if (!pendingVideo || paused || waiting) return;
+  const offset=elapsed-videoAt;
+  if (offset>.28 && film.currentTime<.15 && Number.isFinite(film.duration) && offset<film.duration-.15) film.currentTime=offset;
+  filmReady=true;
+  setVisible(film,true);
+});
+for (const event of ['error','ended','stalled']) film.addEventListener(event,()=>{
+  setVisible(film,false);
+  filmReady=false;
+});
+
+function listNotes(node) {
+  const dialog=node.dialogue.find(l=>elapsed>=l.at && elapsed<l.until);
+  if (dialog !== displayLine) {
+    displayLine=dialog;
+    const label=$('subtitle');
+    label.replaceChildren();
+    setVisible(label,Boolean(dialog));
+    if (dialog) {
+      const who=CAST[dialog.who]?.name || dialog.who;
+      const thumbnail=document.createElement('span');
+      thumbnail.className='speaker-icon';
+      thumbnail.innerHTML=icon('narrator');
+      if (who!=='Voz en off') {
+        const photo=document.createElement('img');
+        photo.className='speaker-photo';
+        photo.src='assets/reparto-'+portraitKey(who)+'.webp';
+        photo.alt='';
+        photo.addEventListener('error',()=>photo.replaceWith(thumbnail),{once:true});
+        label.append(photo);
+      } else label.append(thumbnail);
+      const content=document.createElement('div'), speaker=document.createElement('b'), words=document.createElement('p');
+      speaker.textContent=who; words.textContent=dialog.text;
+      content.append(speaker,words); label.append(content);
+      sound.say(dialog.text,who);
+    } else sound.stopVoice();
+  }
+  sound.mood(!paused,node.musicSilence ? 0 : dialog ? .24 : node.loading ? .55 : 1);
+  const title=node.names?.findLast(([at])=>elapsed>=at && elapsed<at+1.32);
+  const mark=node.messages?.findLast(([at])=>elapsed>=at && elapsed<at+3.4);
+  const signature=[title?.[1],mark?.[1]].join('|');
+  if (change!==signature) {
+    change=signature;
+    const portrait=$('sceneNames');
+    portrait.replaceChildren();
+    if (title) {
+      const {name,role}=CAST[title[1]];
+      const photo=document.createElement('img');
+      photo.src='assets/reparto-'+title[1]+'.webp';
+      photo.alt='';
+      photo.addEventListener('error',()=>photo.remove(),{once:true});
+      const caption=document.createElement('div');
+      caption.textContent=name;
+      portrait.append(photo,caption);
+      if (role) {
+        const small=document.createElement('span');
+        small.textContent=role;
+        caption.append(small);
+      }
+    }
+    setVisible(portrait,Boolean(title));
+    const phone=$('phone');
+    phone.replaceChildren();
+    if (node.device) phone.dataset.device=node.device; else delete phone.dataset.device;
+    if (mark) {
+      const subject=document.createElement('b');
+      subject.textContent=mark[1];
+      if (node.device) phone.insertAdjacentHTML('beforeend',icon(node.device==='phone'?'mobile':'watch'));
+      phone.append(subject,document.createTextNode(mark[2]));
+    }
+    setVisible(phone,Boolean(mark));
+  }
+}
+let lastCard='';
+function render(previous) {
+  const node=current;
+  const index=Math.max(0,node.shots.findLastIndex(s=>elapsed>=s.at));
+  const shot=node.shots[index], shotEnd=node.shots[index+1]?.at || node.duration;
+  if (index!==activeShot) {
+    activeShot=index;
+    showShot(shot,shotEnd-shot.at);
+    showVideo(shot.video || node.video || '',shot.video ? shot.at : 0);
+    if (index>0 && !filmReady) sound.fx('cut');
+  }
+  if (animation && lastArt===shot.art && !reduced) animation.currentTime=(elapsed-shot.at)*1000;
+  if (filmReady && elapsed-videoAt>=film.duration) setVisible(film,false);
+  listNotes(node);
+  const theme=MISSIONS[node.mission];
+  const mark = node.loading ? card('CONSEJO DE CARGA',node.loading,node.quoteBy || '') :
+    node.intro && elapsed<4.8 ? card('MISIÓN 0'+node.mission+'  /  '+theme.time,theme.title,theme.objective) :
+    node.complete && elapsed>=.65 ? card(elapsed>=4.5 && node.achievement ? 'LOGRO DESBLOQUEADO' : 'MISIÓN COMPLETADA',elapsed>=4.5 && node.achievement ? node.achievement : theme.title,node.complete) :
+    node.final && elapsed>=17 ? card('DANI',ENDINGS[finalId].title,ENDINGS[finalId].quote) :
+    node.cards?.find(([start,end])=>elapsed>=start && elapsed<end)?.[2];
+  const cardKey=id+'|'+(mark?.tag || '')+'|'+(mark?.title || '');
+  if (cardKey!==lastCard) {
+    lastCard=cardKey;
+    if (mark) cardOn(mark,Boolean(node.loading));
+    else setVisible($('cinema'),false);
+  }
+  setVisible($('board'),Boolean(node.board && elapsed<4.1));
+  setVisible($('heat'),Boolean(node.heat && elapsed>=6.5));
+  if (node.outcome && elapsed<node.duration*.84) {
+    const option=node.outcome;
+    if (scoreSound!==option.title) {
+      scoreSound=option.title;
+      const target=$('outcome');
+      const badge=document.createElement('b'), title=document.createElement('strong'), delta=document.createElement('p');
+      delta.className='delta '+option.stat;
+      badge.textContent='CONSECUENCIA';
+      title.textContent=option.title;
+      delta.textContent='+'+option.points+' '+CONFIG.stats.find(s=>s.id===option.stat).label;
+      target.replaceChildren(badge,title,delta);
+      setVisible(target,true);
+    }
+  } else setVisible($('outcome'),false);
+  for (const [time,key] of node.effects) {
+    if (time>previous && time<=elapsed) {
+      sound.fx(key);
+      if (key==='camera' || key==='decision' || key==='start') flash();
+    }
+  }
+}
+
+function openChoices() {
+  waiting=true;
+  choiceTime=CONFIG.countdownSeconds;
+  sound.stopVoice();
+  if (pendingVideo) film.pause();
+  hideNotes();
+  sound.mood(true,.19);
+  setVisible($('pause'),false);
+  $('question').textContent=current.question;
+  const buttons=current.options.map((option,i)=>{
+    const button=document.createElement('button');
+    button.type='button';
+    button.className='choice';
+    button.innerHTML='<kbd>'+keys[i]+'</kbd><span></span>'+icon('arrow');
+    button.querySelector('span').textContent=option.label;
+    button.addEventListener('click',()=>choose(i));
+    return button;
+  });
+  $('options').replaceChildren(...buttons);
+  setDecisionMeta();
+  setVisible($('decision'),true);
+  focus($('question'));
+}
+function setDecisionMeta() {
+  const time=choiceTime>0 ? '  /  '+Math.ceil(choiceTime)+' s' : '';
+  $('decisionMeta').textContent='DECISIÓN '+String(state.history.length+1).padStart(2,'0')+' / 06'+time;
+}
+function choose(index) {
+  if (!waiting || !current.options[index]) return;
+  waiting=false;
+  setVisible($('decision'),false);
+  setVisible($('pause'),true);
+  const option=applyChoice(state,id,index);
+  updateScores();
+  begin(id+'-choice-'+index,consequence(current,option,index));
+  focus($('pause'));
+}
+function goNext() {
+  const next=current.next;
+  if (current.options) { openChoices(); return; }
+  if (next==='$ending') {
+    finalId=winner(state);
+    begin('ending-'+finalId,ENDINGS[finalId].scene);
+  } else if (next==='$results') finish();
+  else begin(next,STORY[next]);
+}
+function finish() {
+  current=null;
+  stopFilm();
+  sound.stopVoice();
+  sound.mood(false);
+  hideNotes();
+  selectMode('results');
+  completed.add(finalId);
+  try { localStorage.setItem('grand-theft-molar:finales:v1',JSON.stringify([...completed])); } catch {}
+  const ending=ENDINGS[finalId];
+  $('endingTitle').textContent=ending.title;
+  $('endingQuote').textContent='«'+ending.quote+'»';
+  $('place').textContent='BAHÍA CORAL';
+  $('finalStats').innerHTML=CONFIG.stats.map(({id,icon:type,label})=>
+    '<div class="stat" data-stat="'+id+'">'+icon(type)+'<strong>'+state.scores[id]+'</strong><span>'+label+'</span></div>').join('');
+  const details=[
+    ['Habilidad legendaria',ending.skill],['Rango',ending.rank],
+    ['Misiones completadas',state.missions+'/3'],['Decisiones tomadas',state.history.length+'/6'],
+    ['Nivel de caos',chaos(state)+'/5'],['Finales descubiertos',completed.size+'/3']
+  ];
+  $('finalDetails').innerHTML=details.map(([label,value])=>'<div><span>'+label+'</span><b>'+value+'</b></div>').join('');
+  showShot(shot(0,ending.art,'slow'),48);
+  resultText='He convertido a Dani en '+ending.title+' en Grand Theft Molar. ¿Qué final conseguirás tú?';
+  focus($('endingTitle'));
+}
+function togglePause(value) {
+  if (!current || waiting) return;
+  paused=value;
+  $('pause').innerHTML=icon(paused?'play':'pause');
+  $('pause').setAttribute('aria-label',paused?'Continuar':'Pausar');
+  setVisible($('pauseScreen'),paused);
+  if (paused) {
+    sound.stopVoice();
+    sound.mood(false);
+    if (pendingVideo) film.pause();
+    focus($('resume'));
+  } else {
+    sound.connect();
+    sound.mood(true,current.musicSilence ? 0 : displayLine ? .24 : 1);
+    if (pendingVideo && !film.ended) film.play().catch(()=>{});
+    if (displayLine) sound.say(displayLine.text,CAST[displayLine.who]?.name || displayLine.who);
+    focus($('pause'));
+  }
+}
+
+const grains=Array.from({length:34},(_,i)=>({x:(i*137%1009)/1009,y:(i*223%997)/997,r:.6+(i%7)*.32,v:4+i%11}));
+function resize() {
+  const ratio=Math.min(1.6,devicePixelRatio || 1);
+  canvas.width=Math.round(canvas.clientWidth*ratio);
+  canvas.height=Math.round(canvas.clientHeight*ratio);
+}
+function atmosphere(now) {
+  if (!ink || reduced) return;
+  const w=canvas.width,h=canvas.height, phase=now*.001;
+  const theme=$('experience').dataset.theme;
+  const effect=$('experience').dataset.effect;
+  ink.clearRect(0,0,w,h);
+  const color={intro:'245,135,192',dental:'141,242,219',sport:'255,171,96',party:'219,139,255'}[theme];
+  const beat=theme==='party' ? (Math.sin(phase*Math.PI*4.8)+1)*.5 : .25;
+  const light=ink.createRadialGradient(w*(.68+Math.sin(phase*.26)*.12),h*.35,0,w*.7,h*.35,w*.52);
+  light.addColorStop(0,'rgba('+color+','+(.05+beat*.09)+')');
+  light.addColorStop(1,'rgba('+color+',0)');
+  ink.fillStyle=light;
+  ink.fillRect(0,0,w,h);
+  for (const p of grains) {
+    ink.fillStyle='rgba('+color+','+( .2+Math.sin(phase+p.x*10)*.13)+')';
+    ink.beginPath();
+    ink.arc((p.x*w+phase*p.v) % Math.max(1,w),(p.y*h+Math.sin(phase*.75+p.y*5)*17+h)%Math.max(1,h),p.r,0,Math.PI*2);
+    ink.fill();
+  }
+  if (effect==='training' || effect==='pulse') {
+    ink.strokeStyle='rgba('+color+',.24)';
+    ink.lineWidth=2;
+    const levels=[0,.18,.1,.76,-1,.3,0,.19,0];
+    ink.beginPath();
+    levels.forEach((value,i)=>ink.lineTo(w*(.57+i*.045),h*(.76+value*.06*Math.sin(phase*4+i*.3))));
+    ink.stroke();
+  }
+  if (['medal','spark','neon'].includes(effect)) {
+    ink.strokeStyle='rgba('+color+','+(.14+beat*.13)+')';
+    for (let i=0;i<5;i++) {
+      ink.beginPath();
+      ink.arc(w*.68,h*.43,20+((phase*55+i*38)%Math.max(w,h)),0,Math.PI*2);
+      ink.stroke();
+    }
+  }
+}
+function tick(now) {
+  const delta=last ? Math.min(.12,(now-last)/1000) : 0;
+  last=now;
+  if (!paused) atmosphere(now);
+  if (current && !paused) {
+    if (waiting) {
+      if (CONFIG.countdownSeconds>0 && choiceTime>0) {
+        choiceTime=Math.max(0,choiceTime-delta);
+        if (choiceTime===0) choose(0);
+        else setDecisionMeta();
+      }
+    } else {
+      const previous=elapsed;
+      elapsed=Math.min(current.duration,elapsed+delta);
+      runTime+=elapsed-previous;
+      $('timelineBar').style.transform='scaleX('+Math.min(1,runTime/durationOfShow)+')';
+      render(previous);
+      if (elapsed>=current.duration) goNext();
+    }
+  }
+  requestAnimationFrame(tick);
+}
+
+async function share() {
+  const url=CONFIG.publicUrl || (/^https?:$/.test(location.protocol) ? location.href.split('#')[0] : '');
+  const text=resultText;
+  const full=text+(url ? '\n'+url : '');
+  if (navigator.share) {
+    try {
+      await navigator.share({title:document.title,text,...(url?{url}:{})});
+      return;
+    } catch (error) {
+      if (error.name==='AbortError') return;
+    }
+  }
+  try {
+    if (!navigator.clipboard) throw new Error('clipboard');
+    await navigator.clipboard.writeText(full);
+    $('shareStatus').textContent=url ? 'Resultado y enlace copiados.' : 'Resultado copiado. El enlace se añadirá al publicar el juego.';
+  } catch {
+    const field=$('shareText');
+    field.value=full;
+    setVisible(field,true);
+    focus(field);
+    field.select();
+    $('shareStatus').textContent='Mantén pulsado o usa el teclado para copiar.';
+  }
+}
+
+for (const {id:key,icon:type,label} of CONFIG.stats) {
+  const stat=document.createElement('span');
+  stat.className='stat';
+  stat.dataset.stat=key;
+  stat.title=label;
+  stat.innerHTML=icon(type)+'<strong>0</strong>';
+  stats.set(key,stat.querySelector('strong'));
+  $('stats').append(stat);
+}
+$('start').addEventListener('click',runStart);
+$('replay').addEventListener('click',runStart);
+$('share').addEventListener('click',share);
+$('pause').addEventListener('click',()=>togglePause(!paused));
+$('resume').addEventListener('click',()=>togglePause(false));
+$('sound').addEventListener('click',()=>{
+  muted=!muted;
+  sound.setMute(muted);
+  if (!muted) {
+    sound.connect();
+    if (current && !paused) {
+      sound.mood(true,waiting ? .19 : current.musicSilence ? 0 : displayLine ? .24 : 1);
+      if (displayLine && !waiting) sound.say(displayLine.text,CAST[displayLine.who]?.name || displayLine.who);
+    }
+  }
+  $('sound').innerHTML=icon(muted?'mute':'sound')+'<span>Sonido</span>';
+  $('sound').setAttribute('aria-label',muted?'Activar sonido':'Silenciar sonido');
+  $('sound').setAttribute('aria-pressed',String(!muted));
+  setVisible($('volumeWrap'),true);
+});
+$('volume').value=Math.round(CONFIG.gain*100);
+$('volume').addEventListener('input',event=>sound.setGain(Number(event.target.value)/100));
+document.addEventListener('keydown',event=>{
+  if (event.altKey || event.ctrlKey || event.metaKey || event.repeat || ['INPUT','TEXTAREA'].includes(event.target.tagName)) return;
+  if (waiting) {
+    const upper=event.key.toUpperCase();
+    const index=keys.includes(upper) ? keys.indexOf(upper) : ['1','2','3'].indexOf(upper);
+    if (index>=0) { event.preventDefault(); choose(index); }
+  } else if (current && (event.key==='Escape' || (event.code==='Space' && event.target.tagName!=='BUTTON'))) {
+    event.preventDefault();
+    togglePause(!paused);
+  }
+});
+document.addEventListener('visibilitychange',()=>{
+  if (waiting) sound.mood(!document.hidden,.19);
+  else if (document.hidden && current && !paused) togglePause(true);
+});
+new ResizeObserver(resize).observe($('experience'));
+selectMode('home');
+$('sound').innerHTML=icon('sound')+'<span>Sonido</span>';
+$('sound').setAttribute('aria-pressed','true');
+$('sound').setAttribute('aria-label','Silenciar sonido');
+showShot(shot(0,'cover','slow','64% 46%'),30);
+preload(STORY.sunrise);
+requestAnimationFrame(tick);
+
+</script>
+</body></html>
